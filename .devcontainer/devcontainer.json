@@ -7,14 +7,7 @@
       "extensions": [
         "vscjava.vscode-java-pack",
         "vscjava.vscode-gradle",
-        "ms-vscode.cpptools",
-        "GitHub.remotehub",          # GitHub Repositories (virtual workspaces)
-        "GitHub.codespaces",         # GitHub Codespaces (cloud workspaces)
-        "ms-python.python",          # Python (includes Pylance and debugger)
-        "anthropic.claude-code",     # Claude AI code assistant (optional, if available)
-        "GitHub.copilot",            # GitHub Copilot AI code assistant (optional, if available)
-        "GitHub.copilot-chat",       # GitHub Copilot AI code assistant (optional, if available)
-        "Google.google-antigravity"  # Google Antigravity 
+        "ms-vscode.cpptools"
       ],
       "settings": {
         "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-openjdk-amd64"
