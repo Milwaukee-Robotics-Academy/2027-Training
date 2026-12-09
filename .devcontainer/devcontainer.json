@@ -1,0 +1,22 @@
+{
+  "name": "FRC 2027 Systemcore Development",
+  "image": "wpilib/systemcore-cross-ubuntu-minimal:2027-24.04",
+  "postCreateCommand": "mkdir -p /opt/wpilib && cd /opt/wpilib && curl -L -o wpilib.vsix https://github.com && code --install-extension /opt/wpilib/wpilib.vsix",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vscjava.vscode-gradle",
+        "ms-vscode.cpptools"
+      ],
+      "settings": {
+        "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-openjdk-amd64"
+      }
+    }
+  },
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb",
+    "storage": "32gb"
+  }
+}
