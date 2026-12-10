@@ -1,6 +1,17 @@
 {
-  "name": "FRC 2027 Systemcore Development",
-  "image": "wpilib/systemcore-cross-ubuntu-minimal:2027-24.04",
+  "name": "WPILib Codespace",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Sim GUI (noVNC)",
+      "onAutoForward": "notify"
+    }
+  },
   "postCreateCommand": "mkdir -p /opt/wpilib && cd /opt/wpilib && curl -L -o wpilib.vsix https://github.com/wpilibsuite/vscode-wpilib/releases/download/v2027.0.0-alpha-8/vscode-wpilib-2027.0.0-alpha-8.vsix && code --install-extension /opt/wpilib/wpilib.vsix",
   "customizations": {
     "vscode": {
