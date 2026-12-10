@@ -7,7 +7,7 @@
       "extensions": [
         "vscjava.vscode-java-pack",
         "vscjava.vscode-gradle",
-        "ms-vscode.cpptools"
+        "/opt/wpilib/wpilib.vsix"
       ],
       "settings": {
         "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-openjdk-amd64"
