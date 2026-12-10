@@ -1,6 +1,6 @@
 {
   "name": "WPILib Codespace",
-  "image": "ghcr.io/devcontainers/base:ubuntu-22.04",
+  "image": "wpilib/systemcore-cross-ubuntu-minimal:2027-24.04",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
       "version": "21"
