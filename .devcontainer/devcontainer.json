@@ -1,7 +1,10 @@
 {
   "name": "WPILib Codespace",
-  "image": "https://microsoft.com",
+  "image": "ghcr.io/devcontainers/base:ubuntu",
   "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21"
+    },
     "ghcr.io/devcontainers/features/desktop-lite:1": {},
     "ghcr.io/devcontainers/features/common-utils:2": {}
   },
