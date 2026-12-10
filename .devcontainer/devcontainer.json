@@ -3,7 +3,8 @@
   "image": "wpilib/systemcore-cross-ubuntu-minimal:2027-24.04",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
-      "version": "25"
+      "version": "25",
+      "jdkDistro": "tem"
     },
     "ghcr.io/devcontainers/features/desktop-lite:1": {},
     "ghcr.io/devcontainers/features/common-utils:2": {}
